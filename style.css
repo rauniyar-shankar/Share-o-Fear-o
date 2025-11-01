@@ -1,0 +1,52 @@
+/* ...existing code... */
+
+/* Brand color variables (Luxury: Purple -> Indigo with Cyan accent) */
+:root{
+  --brand-purple: #7C3AED; /* tailwind purple-600 */
+  --brand-indigo: #5B21B6; /* custom indigo */
+  --brand-cyan:   #06B6D4; /* tailwind cyan-400 */
+  --bg-light:     #F8FAFC;
+  --bg-dark:      #0F172A;
+}
+
+/* Gradient utilities used in HTML */
+.brand-gradient{
+  background: linear-gradient(90deg, var(--brand-purple), var(--brand-indigo));
+  border: 0;
+  transition: transform .15s ease, box-shadow .15s ease, opacity .1s ease;
+}
+.brand-gradient:hover{ transform: translateY(-2px); }
+
+.accent-btn{
+  background: var(--brand-cyan);
+  box-shadow: 0 6px 18px rgba(6,182,212,0.15);
+  transition: filter .12s ease, transform .12s ease;
+}
+.accent-btn:hover{ filter: brightness(.95); transform: translateY(-1px); }
+
+/* Progress bar gradient */
+.progress-gradient{
+  background: linear-gradient(90deg, var(--brand-purple), var(--brand-indigo));
+}
+
+/* Focus ring matching cyan accent */
+.focus-cyan:focus{
+  outline: none;
+  box-shadow: 0 0 0 6px rgba(6,182,212,0.08);
+  border-radius: 0.75rem;
+}
+
+/* Subtle glass look for panels (complements tailwind classes) */
+.panel-glass{
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Dark-mode friendly overrides */
+@media (prefers-color-scheme: dark){
+  body{
+    background: var(--bg-dark);
+  }
+}
+
+/* ...existing code... */
